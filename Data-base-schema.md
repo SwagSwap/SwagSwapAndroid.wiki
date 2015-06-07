@@ -1,6 +1,6 @@
 ## Category and tag definition
 * toys
-** vehicle
+  * vehicle
 ** lego
 ** doll
 ** learning
