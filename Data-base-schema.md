@@ -1,30 +1,30 @@
 ## Category and tag definition
 * toys
   * vehicle
-** lego
-** doll
-** learning
+  * lego
+  * doll
+  * learning
 
 * furniture
-** bed
-** change table
+  * bed
+  * change table
 
 * electronics
 * books
 
 * nursing
 * sports
-** bike
-** helmet
-** scooter
+  * bike
+  * helmet
+  * scooter
 * cloth
-** jacket
-** shirt
-** pants
-** shoe
+  * jacket 
+  * shirt
+  * pants
+  * shoe
 * gears
-** stroller
-** car seat
+  * stroller
+  * car seat
 
 ## 1. Data format
 ### Gender
