@@ -32,7 +32,7 @@
 * G - Girl
 * N - neutral
 
-### Birthday
-* YYYY-MM
+### Birthmoth
+It the month number since 1970
 
 3.
