@@ -1,9 +1,19 @@
-## 1. Gender
+## Category definition
+* toys
+* furniture
+* electronics
+* books
+* games
+* nursing
+* sports
+
+## 1. Data format
+### Gender
 * B - Boy
 * G - Girl
 * N - neutral
 
-## 2. Birthday
+### Birthday
 * YYYY-MM
 
 3.
